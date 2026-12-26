@@ -14,3 +14,21 @@ A working, full-stack AI Operating System and 25-agent orchestration runtime eng
 python3 server.py
 # Open http://127.0.0.1:8080 in your browser
 ```
+
+## RPA & Natural Language Programming (NLP) Build Framework
+
+Combines **Natural Language Processing (NLP)** with **Robotic Process Automation (RPA)** orchestration principles (UiPath, Automation Anywhere, Blue Prism patterns executed autonomously via `/api/nlp2code` and the Artifacts Compiler) to turn plain-language instructions into packaged, deployable software:
+
+1. **Instruction Input:** Natural-language specs via UI, CLI, or `/api/nlp2code`.
+2. **NLP Analysis:** Extracts functionality, language, dependencies, and runtime constraints.
+3. **Code Generation:** Synthesizes clean, modular source code from verified templates and LLM output.
+4. **Build & Packaging:** Automates dependency resolution, validation, model serialization, and container bundling.
+5. **Deployment:** Pushes verified builds to Termux/Linux runtimes, GitHub repositories, or cloud targets.
+
+### Backend Module Functions (`backend/sentiment_pipeline.py`)
+
+| Function | Purpose |
+| :--- | :--- |
+| `train_model(texts, labels, model_path, epochs)` | Initializes `blackbox`, compiles a dense neural model (`Adam` + `BinaryCrossentropy`), trains on tokenized sequences, and saves `sentiment_model.h5`. |
+| `load_model(model_path)` | Loads the serialized `.h5` model artifact once into memory with exception handling for zero-overhead reuse. |
+| `predict_sentiment(text, model)` | Runs single-pass inference (`Positive` / `Negative`) with deterministic fallback if `blackbox` is offline. |
