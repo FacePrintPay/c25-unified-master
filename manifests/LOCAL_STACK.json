@@ -1,0 +1,52 @@
+{
+  "ollama_bin": "/data/data/com.termux/files/usr/bin/ollama",
+  "gguf_models": [
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-aquila.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-baichuan.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-bert-bge.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-command-r.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-deepseek-coder.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-deepseek-llm.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-falcon.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-gemma-4.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-gpt-2.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-gpt-neox.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-llama-bpe.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-llama-spm.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-mpt.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-nomic-bert-moe.gguf",
+    "/data/data/com.termux/files/home/compiled_packages/sources/github_repos/llama.cpp/models/ggml-vocab-phi-3.gguf"
+  ],
+  "pathos_dirs": [
+    "/data/data/com.termux/files/home/pathos-campaign",
+    "/data/data/com.termux/files/home/PaTHos-Ai-",
+    "/data/data/com.termux/files/home/pathosai"
+  ],
+  "extension_dirs": [
+    "/data/data/com.termux/files/home/c25_textbook",
+    "/data/data/com.termux/files/home/agentik",
+    "/data/data/com.termux/files/home/platform_texts",
+    "/data/data/com.termux/files/home/agentik-deploy",
+    "/data/data/com.termux/files/home/ai-kre8tive-stargate-qp9p",
+    "/data/data/com.termux/files/home/ai-kre8tive-stargate",
+    "/data/data/com.termux/files/home/stargate-dtest",
+    "/data/data/com.termux/files/home/sigil_working_build",
+    "/data/data/com.termux/files/home/nextjs-boilerplate",
+    "/data/data/com.termux/files/home/c25-archive-agentik",
+    "/data/data/com.termux/files/home/stargate-grpc-nosqlbench",
+    "/data/data/com.termux/files/home/aikre8tive-stargate",
+    "/data/data/com.termux/files/home/ai-web-extensions",
+    "/data/data/com.termux/files/home/agentik-telegram-bot",
+    "/data/data/com.termux/files/home/agentik-monetization",
+    "/data/data/com.termux/files/home/repodepot-stargate",
+    "/data/data/com.termux/files/home/nextjs-enterprise-boilerplate",
+    "/data/data/com.termux/files/home/ai-kre8tive-stargate-wgpk",
+    "/data/data/com.termux/files/home/antora-ui-stargate",
+    "/data/data/com.termux/files/home/ai-kre8tive-stargate-tzs9",
+    "/data/data/com.termux/files/home/Sigil",
+    "/data/data/com.termux/files/home/stargate-grpc-node-client",
+    "/data/data/com.termux/files/home/stargate-grpc-java-client",
+    "/data/data/com.termux/files/home/stargate-grpc-go-client",
+    "/data/data/com.termux/files/home/stargate"
+  ]
+}
